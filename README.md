@@ -127,6 +127,20 @@ Production build: `npm run build` (output: `frontend/dist/`).
 
 Full steps + troubleshooting: [`docs/PROJECT_SETUP.md`](docs/PROJECT_SETUP.md).
 
+## Deploying the frontend to Vercel (free Hobby plan)
+
+Only the React frontend is deployed to Vercel — Vercel cannot run the
+Django backend. Import the GitHub repo, set **Root Directory** to
+`frontend`, Framework **Vite**, Build Command `npm run build`, Output
+Directory `dist`. Do **not** set `VITE_API_URL`; with it unset the site
+falls back to the local content in `frontend/src/config/portfolio.js`, so
+all pages still display. `frontend/vercel.json` contains the SPA rewrite
+so deep links such as `/projects` load correctly.
+
+**Limitation:** the Django backend is not hosted on Vercel, so the
+contact form cannot save messages there — it runs locally only
+(`python manage.py runserver` on port 8000).
+
 ## Admin panel
 
 http://127.0.0.1:8000/admin/ — log in with the superuser created above.
