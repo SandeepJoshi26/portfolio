@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1730 >>
+stream
+BT /F1 14 Tf 50 770 Td (Sandeep Joshi) Tj ET
+BT /F1 10 Tf 50 740 Td (B.Tech CSE Student - AI / ML) Tj ET
+BT /F1 10 Tf 50 724 Td () Tj ET
+BT /F1 10 Tf 50 708 Td (Dwarahat, Uttarakhand, India | GitHub: github.com/SandeepJoshi26) Tj ET
+BT /F1 10 Tf 50 692 Td () Tj ET
+BT /F1 10 Tf 50 676 Td (SUMMARY) Tj ET
+BT /F1 10 Tf 50 660 Td (B.Tech Computer Science student specialising in AI/ML. Builds machine-learning) Tj ET
+BT /F1 10 Tf 50 644 Td (projects end to end: data, training, evaluation and a working demo.) Tj ET
+BT /F1 10 Tf 50 628 Td () Tj ET
+BT /F1 10 Tf 50 612 Td (EDUCATION) Tj ET
+BT /F1 10 Tf 50 596 Td (B.Tech, Computer Science and Engineering - Bipin Tripathi Kumaon Institute) Tj ET
+BT /F1 10 Tf 50 580 Td (of Technology, Dwarahat \(2023 - Present\)) Tj ET
+BT /F1 10 Tf 50 564 Td () Tj ET
+BT /F1 10 Tf 50 548 Td (PROJECTS) Tj ET
+BT /F1 10 Tf 50 532 Td (- License Plate Recognition: OpenCV plate detection, character segmentation,) Tj ET
+BT /F1 10 Tf 50 516 Td (  SVC recognition \(3,060 synthetic samples, 34 classes\). Streamlit demo.) Tj ET
+BT /F1 10 Tf 50 500 Td (- Telco Customer Churn Predictor: Logistic Regression, 73.8% accuracy.) Tj ET
+BT /F1 10 Tf 50 484 Td () Tj ET
+BT /F1 10 Tf 50 468 Td (SKILLS) Tj ET
+BT /F1 10 Tf 50 452 Td (Python, C/C++, JavaScript | NumPy, Pandas, Matplotlib, Scikit-learn,) Tj ET
+BT /F1 10 Tf 50 436 Td (TensorFlow, PyTorch | HTML, CSS, React, Django, Django REST Framework) Tj ET
+BT /F1 10 Tf 50 420 Td (Git, GitHub, VS Code, Jupyter Notebook, Postman) Tj ET
+BT /F1 10 Tf 50 404 Td () Tj ET
+BT /F1 10 Tf 50 388 Td (NOTE: This is a starter resume generated with the portfolio project.) Tj ET
+BT /F1 10 Tf 50 372 Td (Edit it with your real details before sending it to recruiters.) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2093
+%%EOF
